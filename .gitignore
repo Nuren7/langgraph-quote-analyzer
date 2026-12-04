@@ -1,0 +1,25 @@
+# Environment variables & secrets (NEVER commit your API key)
+.env
+.env.local
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files (macOS & Windows)
+.DS_Store
+Thumbs.db
